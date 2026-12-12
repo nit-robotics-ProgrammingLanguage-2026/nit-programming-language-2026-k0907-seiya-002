@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0907"
+secret: "nmm2dsr0"
+owner:
+  username: "seiya-002"
+  id: 337596403
+  accepted_at: "2026-12-12T07:46:41Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0907-ai_vs_human_palindrome"
+  branch: "main"
